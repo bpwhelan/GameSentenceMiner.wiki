@@ -5,6 +5,7 @@ This page is to try and provide some resources for troubleshooting why GSM is no
 ## Says "Replay Buffer Saved" but does nothing else
 
 GSM is not aware of the path that OBS is saving files to. These both need to be the same in order for GSM to pick up the replay.
+
 ![image](https://github.com/user-attachments/assets/3c3fb851-0dba-45b2-8687-bca4546d73ff)
 ![image](https://github.com/user-attachments/assets/70c1333f-fd34-418d-b03a-53d63d19e2d6)
 
