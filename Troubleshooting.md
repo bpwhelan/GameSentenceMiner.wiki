@@ -25,11 +25,15 @@ It's likely that GSM is not receiving Texthook/Clipboard Events from your textho
 
 There isn't really much I can do about this, it's likely due to a poorly timed hook. What you can do however is set a negative `beginning offset` in GSM's `Audio` Settings. Note that `End Offset` also exists.
 
-# Screenshot
+# OBS
 
 ### The Screenshot looks bad, or has weird resolution/format
 
 My script simply takes what is displayed in the OBS replay at a certain point in time. So look through OBS settings in order to attempt to fix any issues you have with screenshots.
+
+### OBS Settings aren't saving after I close GSM
+
+This is something I can't fix, since OBS doesn't have a way to externally close gracefully. I prefer this due to pure convenience. Try closing OBS before GSM if you find that your changes in OBS aren't sticking. 
 
 # Misc
 
