@@ -4,4 +4,4 @@ For example, if the line is ゲーマーＣ「対戦ありがとうございま�
 
 It might give you 対戦ありがとうございました。 OR やっぱりさや猫さんにはまだまだ敵わないみたいですね Depending on which sentence you mine.
 
-To remediate this. I recommend setting up a profile in Yomi to only work on the texthooker page, and set Sentence Termination Characters to Newlines only. You can also set tags in yomitan on this profile in coordination with the Tags to work on setting in GSM to only try and get audio/SS for cards that have that particular tag.
+To remediate this. I recommend setting up a profile in Yomi to only work on the texthooker page, and set Sentence Termination Characters to Newlines only.
