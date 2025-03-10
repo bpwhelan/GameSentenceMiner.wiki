@@ -2,9 +2,12 @@ Since GSM relies on Text Events from voicelines, it helps if the text event is t
 
 However, this is not the case with some OCR systems, such as Kamui. Something triggers the OCR to read the current frame, and then that text may get sent to clipboard. The timing is not as consistent as a texthook, but there are some things in GSM that can help.
 
-Note: Make sure you have **Websocket** turned **OFF** in GSM settings to allow it to listen to clipboard if using Kamui.
+Note: Make sure you have **Websocket** turned **OFF** in GSM settings to allow it to listen to clipboard if using Kamui. And Make sure "Copy To Clipboard" Is Enabled in Kamui.
 
 ![python_sjUHa3enQc](https://github.com/user-attachments/assets/8190889e-f255-496c-8af9-c95a3ac522dc)
+
+![image](https://github.com/user-attachments/assets/35f0426e-9f62-459d-9279-282171b5eb78)
+
 
 ## Beginning Offset
 
