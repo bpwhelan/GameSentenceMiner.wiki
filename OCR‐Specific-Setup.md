@@ -1,10 +1,10 @@
 # OCR Setup
 
-Since GSM relies on Text Events, it helps if the text event is tight to the beginning of the line, which is the case when using some tools that hook into the game and pipe text to clipboard/websocket.
+Since GSM relies on Text Events from voicelines, it helps if the text event is tight to the beginning of the voice line, which is often the case when using some tools that hook into the game and pipe text to clipboard/websocket like Agent/Textractor.
 
 However, this is not the case with some OCR systems, such as Kamui. Something triggers the OCR to read the current frame, and then that text may get sent to clipboard. The timing is not as consistent as a texthook, but there are some things in GSM that can help.
 
-Note: Make sure you have **Websocket** turned **OFF** in GSM settings to allow it to listen to clipboard.
+Note: Make sure you have **Websocket** turned **OFF** in GSM settings to allow it to listen to clipboard if using Kamui.
 
 ![python_sjUHa3enQc](https://github.com/user-attachments/assets/8190889e-f255-496c-8af9-c95a3ac522dc)
 
