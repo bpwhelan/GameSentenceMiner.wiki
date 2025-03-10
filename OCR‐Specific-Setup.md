@@ -1,5 +1,3 @@
-# OCR Setup
-
 Since GSM relies on Text Events from voicelines, it helps if the text event is tight to the beginning of the voice line, which is often the case when using some tools that hook into the game and pipe text to clipboard/websocket like Agent/Textractor.
 
 However, this is not the case with some OCR systems, such as Kamui. Something triggers the OCR to read the current frame, and then that text may get sent to clipboard. The timing is not as consistent as a texthook, but there are some things in GSM that can help.
@@ -20,6 +18,3 @@ This setting allows you to add extra space at the beginning of the audio to acco
 This is a workflow that can help with fine tuning the resulting audio, I recommend using [ocenaudio](https://www.ocenaudio.com/) for this. I have a video out explaining and demoing this feature [here](https://www.youtube.com/watch?v=LKFQFy2Qm64)
 
 ![image](https://github.com/user-attachments/assets/9196fe48-c0dd-4e28-bdd0-93d856b21b81)
-
-
-***
