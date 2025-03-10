@@ -1,0 +1,27 @@
+# OCR Setup
+
+Since GSM relies on Text Events, it helps if the text event is tight to the beginning of the line, which is the case when using some tools that hook into the game and pipe text to clipboard/websocket.
+
+However, this is not the case with some OCR systems, such as Kamui. Something triggers the OCR to read the current frame, and then that text may get sent to clipboard. The timing is not as consistent as a texthook, but there are some things in GSM that can help.
+
+Note: Make sure you have **Websocket** turned **OFF** in GSM settings to allow it to listen to clipboard.
+
+Im going to use Kamui as an example here.
+
+![python_sjUHa3enQc](https://github.com/user-attachments/assets/8190889e-f255-496c-8af9-c95a3ac522dc)
+
+## Beginning Offset
+
+This setting allows you to add extra space at the beginning of the audio to account for any delay in receiving the text event. you almost always want this to be negative.
+
+![image](https://github.com/user-attachments/assets/78b3d699-871e-4aa1-8047-5a79e3b4e3cf)
+
+
+## Open in External Program
+
+This is a workflow that can help with fine tuning the resulting audio, I recommend using [ocenaudio](https://www.ocenaudio.com/) for this. I have a video out explaining and demoing this feature [here](https://www.youtube.com/watch?v=LKFQFy2Qm64)
+
+![image](https://github.com/user-attachments/assets/9196fe48-c0dd-4e28-bdd0-93d856b21b81)
+
+
+***
