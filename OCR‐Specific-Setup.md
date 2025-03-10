@@ -6,8 +6,6 @@ However, this is not the case with some OCR systems, such as Kamui. Something tr
 
 Note: Make sure you have **Websocket** turned **OFF** in GSM settings to allow it to listen to clipboard.
 
-Im going to use Kamui as an example here.
-
 ![python_sjUHa3enQc](https://github.com/user-attachments/assets/8190889e-f255-496c-8af9-c95a3ac522dc)
 
 ## Beginning Offset
