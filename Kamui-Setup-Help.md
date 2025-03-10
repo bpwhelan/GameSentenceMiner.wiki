@@ -13,6 +13,12 @@ This setting allows you to add extra space at the beginning of the audio to acco
 ![image](https://github.com/user-attachments/assets/78b3d699-871e-4aa1-8047-5a79e3b4e3cf)
 
 
+## VAD-Trim Beginning
+
+This setting allows the result from Voice Activation to trim the beginning of the audio, this setting is off by default, but could help in the case where you need a large beginning offset.
+
+![image](https://github.com/user-attachments/assets/83ae188f-78c3-4823-9713-75b3fabe4f08)
+
 ## Open in External Program
 
 This is a workflow that can help with fine tuning the resulting audio, I recommend using [ocenaudio](https://www.ocenaudio.com/) for this. I have a video out explaining and demoing this feature [here](https://www.youtube.com/watch?v=LKFQFy2Qm64)
