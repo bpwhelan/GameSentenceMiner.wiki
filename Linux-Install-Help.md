@@ -9,16 +9,18 @@ Make new venv python3 -m venv venv (maybe do this in ~/.config/GameSentenceMiner
 activate: source venv/bin/activate
 install gsm pip install gamesentenceminer
 Install obs
-Configure OBS:
-    • Tools -> Websocket Server -> Turn on Websocket Server, Get password and put it in GSM's config OR turn off auth (should be fine for private network)
-    • Settings -> Output
-        ○ Recording
-            § Recording Path: Set to /home/{YOUR_USER}/Videos/GSM
-            § Recording Quality: High Quality (Optional
-            § Audio Encoder: Opus (Optional)
-        ○ Replay Buffer
-        ○ Maximum Replay Time 60-90s
-    • Setup Scene for your game, I cant really help with this, just make sure you get audio and video output
+
+## Configure OBS:
+* Tools -> Websocket Server -> Turn on Websocket Server, Get password and put it in GSM's config OR turn off auth (should be fine for private network)
+    * Settings -> Output
+        * Recording
+            * Recording Path: Set to /home/{YOUR_USER}/Videos/GSM
+            * Recording Quality: High Quality (Optional
+            * Audio Encoder: Opus (Optional)
+        * Replay Buffer
+        * Maximum Replay Time 60-90s
+    * Setup Scene for your game, I cant really help with this, just make sure you get audio and video output
+
 Install Anki and Anki Connect (assume this is already done)
 
 run gamesentenceminer in terminal that's venv activated
