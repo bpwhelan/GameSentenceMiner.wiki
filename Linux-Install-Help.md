@@ -5,9 +5,9 @@ IF you want to do this for Steam Deck, and have a Windows Machine, I would perso
 Instructions for debian/ubuntu, I will not make instructions for other distros, linux people are responsible for figuring it out beyond that.
 
 Install Python and other  sudo apt install python3 python3-venv python3-tk python3-pip
-Make new venv python3 -m venv venv (maybe do this in ~/.config/GameSentenceMiner for cleanliness, but up to you)
-activate: source venv/bin/activate
-install gsm pip install gamesentenceminer
+Make new venv `python3 -m venv venv` (maybe do this in ~/.config/GameSentenceMiner for cleanliness, but up to you)
+activate: `source venv/bin/activate`
+install gsm `pip install gamesentenceminer`
 Install obs
 
 ## Configure OBS:
@@ -27,13 +27,15 @@ Install obs
 
 Install Anki and Anki Connect (assume this is already done)
 
-run gamesentenceminer in terminal that's venv activated
+run `gamesentenceminer` in terminal that's venv activated
 
 I do not have a viable gaming setup, so I cannot really test mining from a game currently, but I know at least one person has had success with it in linux.
 
 Known Issues just from me looking around…
 
-Tray icon Doesn’t work, you need to manually run python -m GameSentenceMiner.config_gui while venv activated, or edit the config manually at ~/.config/GameSentenceMiner/config.json
+Tray icon Doesn’t work, you need to manually run `python -m GameSentenceMiner.config_gui` while venv activated, or edit the config manually at `~/.config/GameSentenceMiner/config.json`
 
+```python
 root = ttk.Window(themename='darkly')
 window = ConfigApp(root)
+```
