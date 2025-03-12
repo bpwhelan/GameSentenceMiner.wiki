@@ -21,6 +21,10 @@ Install obs
         * Maximum Replay Time 60-90s
     * Setup Scene for your game, I cant really help with this, just make sure you get audio and video output
 
+
+***
+
+
 Install Anki and Anki Connect (assume this is already done)
 
 run gamesentenceminer in terminal that's venv activated
