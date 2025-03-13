@@ -11,7 +11,7 @@ Note: Make sure you have **Websocket** turned **OFF** in GSM settings to allow i
 
 ## Beginning Offset
 
-This setting allows you to add extra space at the beginning of the audio to account for any delay in receiving the text event. you almost always want this to be negative.
+This setting allows you to add extra space at the beginning of the audio to account for any delay in receiving the text event. you almost always want this to be negative. If the voice in your cards always starts in the middle of the line, add more delay. Also try to scan as soon as the text appears if you can.
 
 ![image](https://github.com/user-attachments/assets/78b3d699-871e-4aa1-8047-5a79e3b4e3cf)
 
