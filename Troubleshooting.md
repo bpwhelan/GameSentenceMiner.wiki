@@ -25,6 +25,8 @@ It's likely that GSM is not receiving Texthook/Clipboard Events from your textho
 
 There isn't really much I can do about this, it's likely due to a poorly timed hook. What you can do however is set a negative `beginning offset` in GSM's `Audio` Settings. Note that `End Offset` also exists.
 
+This could also be due to using a feature like Agent's "Translate", which creates a 2nd text event, and breaks the timing.
+
 # OBS
 
 ### The Screenshot looks bad, or has weird resolution/format
