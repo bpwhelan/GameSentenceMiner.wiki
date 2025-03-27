@@ -15,7 +15,7 @@ Welcome to the **GameSentenceMiner** wiki! This project is designed to help you 
    - Set up GameSentenceMiner on your system.
 
 2. **[Troubleshooting](https://github.com/bpwhelan/GameSentenceMiner/wiki/Troubleshooting)**
-   - Some Common Issues and how to fix them.
+   - Some common issues and how to fix them.
 
 3. **[Kamui Setup Help](https://github.com/bpwhelan/GameSentenceMiner/wiki/Kamui-Setup-Help)**
    - If using Kamui, there are some settings that can help.
