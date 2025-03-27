@@ -18,6 +18,6 @@ Welcome to the **GameSentenceMiner** wiki! This project is designed to help you 
    - Some common issues and how to fix them.
 
 3. **[Kamui Setup Help](https://github.com/bpwhelan/GameSentenceMiner/wiki/Kamui-Setup-Help)**
-   - If using Kamui, there are some settings that can help.
+   - If you're using Kamui, there are some settings that can help.
 
 ### 🚀 Happy sentence mining!
