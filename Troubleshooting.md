@@ -1,4 +1,4 @@
-This page is to try and provide some resources for troubleshooting why GSM is not working properly. I will put this in a bit of an FAQ style.
+This page tries to provide some resources for troubleshooting GSM when it is not working properly. I will put this in a bit of an FAQ style.
 
 # Setup/Use
 
@@ -11,27 +11,27 @@ GSM is not aware of the path that OBS is saving files to. These both need to be 
 
 ### I don't want to use 1-click creation, how do I use GSM?
 
-This is actually how it used to be in the first iteration of GSM. All that you will need to do is save the replay buffer in OBS, and GSM will kick it's processing off and update the latest card in Anki. You can configure hotkey in OBS's settings.
+This is actually how it used to be in the first iteration of GSM. All you will need to do is save the replay buffer in OBS, and GSM will kick it's processing off and update the latest card in Anki. You can configure hotkey in OBS's settings.
 
 # Audio
 
-The Audio Trimming Logic has not been touched for months, and I don't plan on making changes anytime soon, that being said, here are some issues you may face.
+The Audio Trimming Logic has not been touched for months, and I don't plan on making changes anytime soon. With that being said, here are some issues you may face.
 
 ### There is a bunch of Extra Audio at the beginning of my card. 
 
-It's likely that GSM is not receiving Texthook/Clipboard Events from your texthooking software, double check these settings in GSM and your texthooker to make sure they line up.
+It's likely that GSM is not receiving Texthook/Clipboard Events from your texthooking software. Double check these settings in GSM and your texthooker to make sure they line up.
 
 ### Audio is cut off in the beginning
 
-There isn't really much I can do about this, it's likely due to a poorly timed hook. What you can do however is set a negative `beginning offset` in GSM's `Audio` Settings. Note that `End Offset` also exists.
+There isn't really much I can do about this. It's likely due to a poorly timed hook. What you can do however is set a negative `beginning offset` in GSM's `Audio` Settings. Note that `End Offset` also exists.
 
 This could also be due to using a feature like Agent's "Translate", which creates a 2nd text event, and breaks the timing.
 
 # OBS
 
-### The Screenshot looks bad, or has weird resolution/format
+### The Screenshot looks bad or has weird resolution/format
 
-My script simply takes what is displayed in the OBS replay at a certain point in time. So look through OBS settings in order to attempt to fix any issues you have with screenshots.
+My script simply takes what is displayed in the OBS replay buffer at a certain point in time, so look through the OBS settings in order to attempt to fix any issues you have with screenshots.
 
 ### OBS Settings aren't saving after I close GSM
 
