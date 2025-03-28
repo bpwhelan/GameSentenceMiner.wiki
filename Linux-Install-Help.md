@@ -1,8 +1,8 @@
-Linux is technically supported, but is not the main focus of this project. I like Linux Gaming as a concept, but Windows will likely always be king in that regard. These instructions are very rough, but were done on a fresh install of Ubuntu.
+Linux is technically supported, but is not the main focus of this project. I like Linux gaming as a concept, but Windows will likely always be king in that regard. These instructions are very rough and were done on a fresh install of Ubuntu.
 
-IF you want to do this for Steam Deck, and have a Windows Machine, I would personally recommend instead having a setup that includes Installing GSM/Anki on Windows, and then remote gaming with Moonlight/Sunshine. You can map the back buttons to alt tab, etc, and the little square areas for mouse interaction. I might write more detialed instructions at another time.
+IF you want to do this for Steam Deck and have a Windows machine, I would personally recommend having a mixed setup instead, which involved having GSM/Anki/game running on the computer and remotely stream them to the Steam Deck with Moonlight/Sunshine. You can map the back buttons to alt-tab, etc., and the little square areas for mouse interaction. I might write more detailed instructions at another time.
 
-Instructions for debian/ubuntu, I will not make instructions for other distros, linux people are responsible for figuring it out beyond that.
+Instructions for Debian/Ubuntu only. I will not make one for other distros. Linux people are responsible for figuring it out beyond that.
 
 Install Python and other  sudo apt install python3 python3-venv python3-tk python3-pip
 Make new venv `python3 -m venv venv` (maybe do this in ~/.config/GameSentenceMiner for cleanliness, but up to you)
@@ -15,11 +15,11 @@ Install obs
     * Settings -> Output
         * Recording
             * Recording Path: Set to /home/{YOUR_USER}/Videos/GSM
-            * Recording Quality: High Quality (Optional
+            * Recording Quality: High Quality (Optional)
             * Audio Encoder: Opus (Optional)
         * Replay Buffer
         * Maximum Replay Time 60-90s
-    * Setup Scene for your game, I cant really help with this, just make sure you get audio and video output
+    * Setup Scene for your game, I can't really help with this. Just make sure you get audio and video output.
 
 
 ***
