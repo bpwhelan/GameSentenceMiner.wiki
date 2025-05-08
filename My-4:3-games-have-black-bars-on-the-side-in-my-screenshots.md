@@ -6,6 +6,7 @@ First make sure to turn off replay buffer.
 ![image](https://github.com/user-attachments/assets/d7f1392c-0f38-4e26-9429-faa2498bf8fe)
 ![image](https://github.com/user-attachments/assets/7174cf5b-a26f-4df7-ac4e-e09065bc71c7)
 
+The last step requires a bit of math, just make sure it's 4:3 on the right.
 Switch to this profile whenever you need to record in 4:3
 
 ### Automatic
