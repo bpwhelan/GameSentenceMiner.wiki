@@ -4,7 +4,7 @@ IF you want to do this for Steam Deck and have a Windows machine, I would person
 
 Instructions for Debian/Ubuntu only. I will not make one for other distros. Linux people are responsible for figuring it out beyond that.
 
-Install Python and other  sudo apt install python3 python3-venv python3-tk python3-pip
+Install Python 3.10, 3.11, or 3.12 and other python dependencies with `sudo apt install python3 python3-venv python3-tk python3-pip`
 Make new venv `python3 -m venv venv` (maybe do this in ~/.config/GameSentenceMiner for cleanliness, but up to you)
 activate: `source venv/bin/activate`
 install gsm `pip install gamesentenceminer`
