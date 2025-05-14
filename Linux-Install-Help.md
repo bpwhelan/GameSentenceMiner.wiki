@@ -33,7 +33,7 @@ I do not have a viable gaming setup, so I cannot really test mining from a game 
 
 Known Issues just from me looking around…
 
-Tray icon Doesn’t work, you need to manually run `python -m GameSentenceMiner.config_gui` while venv activated, or edit the config manually at `~/.config/GameSentenceMiner/config.json`
+Tray icon may not work, you need to manually run `python -m GameSentenceMiner.config_gui` while venv activated, or edit the config manually at `~/.config/GameSentenceMiner/config.json`
 
 ```python
 root = ttk.Window(themename='darkly')
