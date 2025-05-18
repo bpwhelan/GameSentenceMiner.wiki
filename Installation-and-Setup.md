@@ -1,4 +1,36 @@
-# Install
+# Basic Sentence Mining Setup
+
+## Text Hooking Basics
+
+The first thing we need for GSM/Flash Card Creation is text from games. Here are some options of getting Text from Games.
+ 
+- [Agent](https://github.com/0xDC00/agent) - Conventional Games + Nintendo Switch Emulation
+- [Textractor](https://github.com/Artikash/Textractor) - For a lot of VNs
+- [LunaTranslator](https://github.com/HIllya51/LunaTranslator) - Lots of games supported, questionably safe to install(?)
+- [GSM OwOCR](https://www.youtube.com/watch?v=a9luoVMArP0)
+
+All of these can either output text from games into either your clipboard and/or send text to a websocket endpoint.
+
+## Flashcard Creation
+
+GSM does not create flashcards, so you need a way of doing that.
+
+Here are a few ways you can view the Game's Text and create flashcards.
+
+With [Yomitan](https://github.com/yomidevs/yomitan):
+
+- [GSM Texthooker](http://localhost:55000/texthooker) - GSM Needs to be running
+- External Texthooker - A popular one is [renji's](https://renji-xd.github.io/texthooker-ui/).
+
+![image](https://github.com/user-attachments/assets/f1c8d1cb-9ea9-45b7-8b70-3b93e6bdeb57)
+
+Other Options:
+
+- [JL](https://github.com/rampaa/JL) - A standalone program for lookups. Can also create flashcards.
+
+![image](https://github.com/user-attachments/assets/cde026c3-24ae-4518-9f90-7ada60b72ed3)
+
+# GSM Install
 
 Grab the latest Installer `https://github.com/bpwhelan/GameSentenceMiner/releases` and run it. 
 
@@ -11,7 +43,7 @@ It will install everything for you, including:
 
 It will also do some basic config setup for you in both OBS and GSM, but there are a few settings I want to also explain in the next section.
 
-# Setup
+# GSM Setup
 
 ## OBS
 
@@ -28,10 +60,13 @@ Here are the settings I use in OBS. Make sure the recording's folder is the same
 ![image](https://github.com/user-attachments/assets/0056816d-af3c-4a3c-bc6a-4aff5c28cadb)
 ![image](https://github.com/user-attachments/assets/dd2f95a6-f546-41d9-8136-de7b1b035a5d)
 
-Here is an example of setting up a source for a game.
+GSM Can now setup scene and source for you. This is now recommended, but you can still setup your own scenes/sources as well.
 
-![image](https://github.com/user-attachments/assets/bd1b39f9-b1b6-4722-895b-d457570b503e)
-![image](https://github.com/user-attachments/assets/7941d90d-2fd7-49e6-bc29-c29189e93051)
+![image](https://github.com/user-attachments/assets/36615451-13e6-4b82-b063-cf2ece4e0793)
+
+- **1** - Game/Window to capture
+- **2a** - Window Capture works on most applications.
+- **2b** - Game Capture for if your Game is fullscreen, or if Window Capture does not work.
 
 
 ## GameSentenceMiner
@@ -48,7 +83,7 @@ behind config options.
 
 ### Websocket
 
-GSM supports receiving text from either clipboard or websocket. I have websocket turned on by default to encourage its usage, since it's cleaner for the user; however, if you need to use clipboard for programs like OCR/Kamui, you need to turn this OFF.
+GSM supports receiving text from either clipboard or websocket. I have websocket turned on by default to encourage its usage, since it's cleaner for the user.
 
 ![image](https://github.com/user-attachments/assets/9da7e562-56e7-4556-8778-a52f280f083b)
 
