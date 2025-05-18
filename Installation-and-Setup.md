@@ -69,7 +69,7 @@ GSM Can now setup scene and source for you. This is now recommended, but you can
 - **2b** - Game Capture for if your Game is fullscreen, or if Window Capture does not work.
 
 
-## GameSentenceMiner
+## GSM Config
 
 To open the configuration GUI:
 
