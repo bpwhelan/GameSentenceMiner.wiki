@@ -1,6 +1,8 @@
 New to GSM is the ability to ask AI for a certain result to be input into your anki card. There are two prompts pre-written for both context-aware translations, and context summaries.
 
-Currently only Gemini is supported, since it's probably the easiest to support, and it's API has a free tier.
+Currently only Gemini and GROQ are supported, since they are probably the easiest to support, and it's API has a free tier.
+
+Note: Gemini's Free tier only applies to these countries. https://ai.google.dev/gemini-api/docs/available-regions
 
 # Setup
 
