@@ -15,6 +15,9 @@ Instead of targeting the game's window, you can open up the OBS projector (eithe
 Also make sure you draw any areas on the OBS Projector, not the game.
 
 ## 1. Open Projector
+
+Here are multiple ways you can open the projector, you only need to do one.
+
 ![image](https://github.com/user-attachments/assets/7f30e34b-da49-4e59-9e28-d7ecaad3b44a)
 ![image](https://github.com/user-attachments/assets/b9202b1a-ae63-40b3-a2d8-2588cb9dc3a8)
 ![image](https://github.com/user-attachments/assets/dce93d79-bafc-4010-ac19-5cf46baebf4f)
