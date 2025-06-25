@@ -16,7 +16,7 @@ Also make sure you draw any areas on the OBS Projector, not the game.
 
 ## 1. Open Projector
 
-Here are multiple ways you can open the projector, you only need to do one.
+Here are multiple ways you can open the projector, you only need to do one. Both Windowed and FullScreen do work, but I would recommend fullscreen especially if you want to OCR the entire window.
 
 ![image](https://github.com/user-attachments/assets/7f30e34b-da49-4e59-9e28-d7ecaad3b44a)
 ![image](https://github.com/user-attachments/assets/b9202b1a-ae63-40b3-a2d8-2588cb9dc3a8)
