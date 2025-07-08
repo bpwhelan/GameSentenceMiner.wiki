@@ -114,7 +114,7 @@ This tab is for configuring all the essential file and folder locations.
 >
 > **Default Value**: `~/Videos/GSM/Audio/`
 
-**Details**: This is the folder where the final, trimmed audio clips will be saved. It is **highly recommended** to set this to your Anki `collection.media` folder so that Anki can find the audio files automatically. You can use the "Get Anki Media Collection" button on the Audio tab to set this easily.
+**Details**: This is the folder where the final, trimmed audio clips will be saved.
 
 ### <span style="color:darkorange">Screenshot Destination</span>
 > **Tooltip**: Path where the Screenshot will be saved.
