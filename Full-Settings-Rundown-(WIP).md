@@ -1,7 +1,3 @@
-Of course. Here is the updated raw markdown wiki page, incorporating the default values from the provided dataclasses and updating descriptions accordingly.
-
----
-
 # GameSentenceMiner Configuration Guide
 
 Welcome to the comprehensive guide for configuring GameSentenceMiner (GSM). This document details every setting available in the configuration window to help you tailor the application to your specific sentence mining workflow.
