@@ -18,7 +18,7 @@ Install obs
             * Recording Quality: High Quality (Optional)
             * Audio Encoder: Opus (Optional)
         * Replay Buffer
-        * Maximum Replay Time 60-90s - This can go much higher as of recent versions, but timing might be affected.
+        * Maximum Replay Time 60-90s - This can go much higher as of recent versions.
     * Setup Scene for your game, I can't really help with this. Just make sure you get audio and video output.
 
 
