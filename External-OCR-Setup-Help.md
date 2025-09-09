@@ -1,3 +1,16 @@
+GSM has it's own OCR now, and a lot of care has gone into making the best offering possible. But Maybe you still want to use another system's ocr...
+
+You still can, but you will have to mess with Audio offsets, poorly trimmed audio, etc. but here is how you can do it.
+
+#External OCRs
+
+## LunaTranslator
+All that's needed is to turn on the webserver in LunaTranslator. (SEE MORE ABOUT CONFIG IN FURTHER DOWN).
+
+<img width="1282" height="813" alt="LunaTranslator_o3GKdXB6eM" src="https://github.com/user-attachments/assets/38bd73c0-a463-4c43-acb2-917b43779c61" />
+
+## Kamui
+
 Since GSM relies on Text Events from voice lines, it helps if the text event is closely aligned to the beginning of the voice line, which is often the case when using some tools that hook into the game and pipe text to clipboard/websocket like Agent/Textractor.
 
 However, this is not the case with some OCR systems, such as Kamui. The timing is not as consistent as a texthooker because it needs to trigger the OCR to read the current frame before sending the texts to clipboard. Fortunately, there are some settings in GSM that can help mitigate this issue.
@@ -8,6 +21,7 @@ Note: Make sure you have **Clipboard** set to ON in GSM settings and "Copy To Cl
 
 ![image](https://github.com/user-attachments/assets/35f0426e-9f62-459d-9279-282171b5eb78)
 
+# GSM Config
 
 ## Beginning Offset
 
