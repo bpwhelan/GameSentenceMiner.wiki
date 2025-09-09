@@ -1,6 +1,10 @@
-GSM has it's own OCR now, and a lot of care has gone into making the best offering possible. But Maybe you still want to use another system's ocr...
+# DISCLAIMER
 
-You still can, but you will have to mess with Audio offsets, poorly trimmed audio, etc. but here is how you can do it.
+GSM has its own OCR now, and a lot of care has gone into making the best offering possible. But maybe you still want to use another system's ocr...
+
+You still can, but you will have to deal with a whole host of **issues**... Flooding Texthooker, Poorly Trimmed Audio, Inaccurate Screenshot Timing, etc....
+
+Here are a few examples.
 
 # External OCRs
 
