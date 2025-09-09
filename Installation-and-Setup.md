@@ -121,7 +121,7 @@ To fully uninstall GSM you will need to.
 
 1. Uninstall GSM in Windows
 2. Remove the `C:\Users\{YOUR_USER}\AppData\Roaming\GameSentenceMiner` if you want to remove everything.
-3. Remove `python`, `obs-studio`, `ffmpeg` to get most of the files from that folder out. This will keep your config in case you want to install GSM at a later date.
+3. If you want to keep settings, in the above folder remove `python`, `obs-studio`, `ffmpeg` to get most of the files. This will keep your config in case you want to install GSM at a later date.
 4. If you run into issues removing the whole folder, make sure you don't have GSM open, Gsm's OBS open, GSM's OcenAudio open, etc.
 
 
