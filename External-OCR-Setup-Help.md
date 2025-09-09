@@ -5,7 +5,7 @@ You still can, but you will have to mess with Audio offsets, poorly trimmed audi
 # External OCRs
 
 ## LunaTranslator
-All that's needed is to turn on the webserver in LunaTranslator. (SEE MORE ABOUT CONFIG IN FURTHER DOWN).
+All that's needed is to turn on the webserver in LunaTranslator. (SEE MORE ABOUT CONFIG FURTHER DOWN).
 
 <img width="1282" height="813" alt="LunaTranslator_o3GKdXB6eM" src="https://github.com/user-attachments/assets/38bd73c0-a463-4c43-acb2-917b43779c61" />
 
