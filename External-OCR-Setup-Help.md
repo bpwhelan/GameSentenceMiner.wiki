@@ -4,7 +4,7 @@ GSM has its own OCR now, and a lot of care has gone into making the best offerin
 
 You still can, but you will have to deal with a whole host of **issues**... Flooding Texthooker, Poorly Trimmed Audio, Inaccurate Screenshot Timing, etc....
 
-Here are a few examples.
+Here are a few examples. It is unlikely that I provide more support than this.
 
 # External OCRs
 
