@@ -2,7 +2,7 @@ GSM has it's own OCR now, and a lot of care has gone into making the best offeri
 
 You still can, but you will have to mess with Audio offsets, poorly trimmed audio, etc. but here is how you can do it.
 
-#External OCRs
+# External OCRs
 
 ## LunaTranslator
 All that's needed is to turn on the webserver in LunaTranslator. (SEE MORE ABOUT CONFIG IN FURTHER DOWN).
