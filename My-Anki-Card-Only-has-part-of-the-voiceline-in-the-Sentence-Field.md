@@ -5,3 +5,17 @@ For example, if the line is `ゲーマーＣ「対戦ありがとうございま
 It might give you `対戦ありがとうございました。` OR `やっぱりさや猫さんにはまだまだ敵わないみたいですね` depending on which sentence you mine.
 
 To remediate this. I recommend setting up a profile in Yomitan to only work on the texthooker page, and set `Sentence Termination Characters` to `Newlines only`.
+
+### Create new Profile
+
+<img width="749" height="249" alt="msedge_iCfRVXjpei" src="https://github.com/user-attachments/assets/09770ed6-fdec-4791-af20-0df0aaebecd5" />
+<img width="625" height="420" alt="msedge_IE55wbxiel" src="https://github.com/user-attachments/assets/e23e0434-804c-4336-ad4b-fd23f36dc839" />
+
+### Configure Profile to only work on texthooker
+
+<img width="637" height="426" alt="msedge_RjMLCi48fG" src="https://github.com/user-attachments/assets/47a80f26-8e69-4854-9cf8-0032120ce55c" />
+<img width="623" height="420" alt="msedge_mpiHh5KmZw" src="https://github.com/user-attachments/assets/7c136a85-1f26-4721-912c-d2a34c3a6093" />
+
+### Set Termination Method
+
+<img width="723" height="395" alt="msedge_tFmYtlK7XX" src="https://github.com/user-attachments/assets/b96a3a83-f09b-4513-ab9a-0fb2a258e78d" />
