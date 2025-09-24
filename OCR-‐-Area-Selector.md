@@ -10,5 +10,5 @@ In GSM's OCR, there are multiple boxes available for selection. Each box serves 
 
 There are no technical limits to how many of each box you can have, but it is recommended to keep it to a minimum for ease of use and performance.
 
-These boxes are not shown on your game, only on the area selector screen. You need a valid OBS Scene (setup in `Home`) in order to setup OCR for that game.
+These boxes are not shown on your game, only in the area selector popup. You need a valid OBS Scene (setup in `Home`) in order to setup OCR for that game.
 
