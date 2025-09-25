@@ -12,7 +12,7 @@ These are currently hard-coded but may be customizable in the future.
 * **`Alt + Shift + Y`** - Open Yomitan Settings
 
 
-# Main Box
+# Floating Box
 
 <img alt="image" src="https://github.com/user-attachments/assets/e7b50742-8d43-44d6-b08d-924d057a177b" />
 
