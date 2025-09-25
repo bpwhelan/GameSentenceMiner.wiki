@@ -12,6 +12,10 @@ There are no technical limits to how many of each box you can have, but it is re
 
 These boxes are not shown on your game, only in the area selector popup. You need a valid OBS Scene (setup in `Home`) in order to setup OCR for that game.
 
+
+***
+
+
 ### Menu Boxes - Ignore Menu Text on Automatic Capture Example
 
 In the case that ALL text that's captured automatically is in a purple box, the text will be ignored. This is useful for scenarios where you want to ensure that no text is captured automatically, such as when a menu is open. This is a good example here, when you open menu, this text will not be sent to texthooker. Note: Currently this is only for OneOCR as `Stability OCR`.
@@ -19,3 +23,5 @@ In the case that ALL text that's captured automatically is in a purple box, the 
 <img alt="image" src="https://github.com/user-attachments/assets/aaefe5e6-4a76-47f4-8fd9-f76883832299" />
 
 
+
+***
