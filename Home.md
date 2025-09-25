@@ -5,9 +5,11 @@ Welcome to the **GameSentenceMiner** wiki! This project is designed to help you 
 ## Features
 
 - 🎮 **Extract voiced lines** from games with minimal effort  
-- 🔊 **Automatically trim** game audio to match spoken dialogue  
-- 📝 **Create Anki flashcards** with screenshots, subtitles, and audio  
-- 🛠 **Customizable settings** for fine-tuning your experience  
+- 🔊 **Automatically trim** game audio to match spoken dialogue
+- Clean, and fast OCR
+- Overlay for on-screen lookups
+- AI Translations
+- Video Trimming for Content Creation
 
 ## Getting Started
 
