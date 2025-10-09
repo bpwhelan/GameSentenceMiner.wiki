@@ -23,5 +23,11 @@ In the case that ALL text that's captured automatically is in a purple box, the 
 <img alt="image" src="https://github.com/user-attachments/assets/aaefe5e6-4a76-47f4-8fd9-f76883832299" />
 
 
+## Import/Export Boxes
+
+You can now import and export your configured boxes. This is useful for sharing your configuration with others or for backing up your configuration. This exports/imports to and from your **clipboard**. This is especially useful for if you have a complex setup and want to share it with others who want to play the same game.
+
+![alt text](image.png)
+
 
 ***
