@@ -3,6 +3,10 @@
 
 GSM Overlay is a separate app that is packaged in with GSM on Windows. This app allows for Yomitan lookups directly on the page where the text is in the game. All that's really needed to get this working is booting it up from GSM's `Home` Tab, and setting up Yomitan or importing Yomitan Settings/Dictionaries.
 
+# How does it work?
+
+GSM Overlay works by creating a transparent window that sits on top of your game. When the window is open, GSM will then begin capturing your screen on every text event from Agent, Textractor, LunaTranslator, GSM's OCR, etc. And then scan that captured image for text. If text is found, it gets displayed in 
+
 ## Hotkeys
 
 These are currently hard-coded but may be customizable in the future.
@@ -10,23 +14,41 @@ These are currently hard-coded but may be customizable in the future.
 * **`Alt + Shift + H`** - Hide/Show Main Box
 * **`Alt + Shift + J`** - Hide/Show Overlay - Useful if you cant seem to click on something because the overlay is in the way.
 * **`Alt + Shift + Y`** - Open Yomitan Settings
+* **`Alt + Shift + S`** - Open Overlay's Settings
 
 
 # Floating Box
 
 <img alt="image" src="https://github.com/user-attachments/assets/e7b50742-8d43-44d6-b08d-924d057a177b" />
 
-This is just an alternative to the on-screen lookups, and exists so you can get into Settings/Yomitan Settings. This can be hidden using `Alt+Shift+H` to just use the on-screen lookups.
+This is just an alternative to the on-screen lookups, and exists so you can get into Settings/Yomitan Settings. I recommend hiding this, and just relying on the on-screen lookups.
 
 
 ## Settings
 
-<img alt="image" src="https://github.com/user-attachments/assets/328b8e69-fca0-490a-958b-1279302a4f41" />
+### GSM Settings
+
+![alt text](image-2.png)
+
+* **Websocket Port** - Port the overlay listens on for incoming plaintext websocket messages. Default: `55499`.
+* **Engine** - Which overlay engine to use (e.g. `OverlayEngine.LENS.value`). Default: `OverlayEngine.LENS.value`.
+* **Monitor to Capture** - Display index to capture (0 = primary). Default: `0`.
+* **Periodic Scan** - If enabled, the overlay will scan at regular intervals instead of only on text events. Default: `False`.
+* **Periodic Interval** - Seconds between periodic scans when `periodic` is enabled. Default: `1.0`.
+* **Scan Delay** - Seconds to wait after a text event before performing a scan (Useful if the game's text doesn't appear instantly). Default: `0.25`.
+* **Minimum Character Size** - Ignore detected text smaller than this pixel height (set to `0` to disable). Default: `0`.
+
+### Overlay Settings
+
+![alt text](image-1.png)
 
 * **Font Size** - Change the font size of the text in the main box.
 * **Primary Websocket URI** - This is the URI that receives plaintext that goes into the mainbox. <span style="color:red">This should not be changed unless you know what you're doing.</span>
 * **Secondary Websocket URI** - This is the URI that receives Character-Level Coordinates for on-screen lookups. <span style="color:red">This should not be changed unless you know what you're doing.</span>
 * **Enable Magpie Compatibility** - If you use Magpie, enabling this will allow GSM Overlay to work with Magpie Scaled Windows. This changes a lot of functionality in the overlay, so only enable this if you use Magpie, or want this overlay to be more greedy with focus.
+* **Only show Overlay on Hotkey** - If enabled, the overlay window will only show and allow yomitan lookups when the `Show Overlay Hotkey` Hotkey is pressed. This is useful for games that have a lot of clickable elements that the overlay may get in the way of.
+* **Show Background Behind Text** - If Enabled, a fading border will be placed around all text that's shown in the overlay.
+
 
 ## Recommended Yomitan Settings
 
