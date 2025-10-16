@@ -5,7 +5,7 @@ GSM Overlay is a separate app that is packaged in with GSM on Windows. This app 
 
 # How does it work?
 
-GSM Overlay works by creating a transparent window that sits on top of your game. When the window is open, GSM will then begin capturing your screen on every text event from Agent, Textractor, LunaTranslator, GSM's OCR, etc. And then scan that captured image for text. If text is found, it gets displayed in 
+GSM Overlay works by creating a transparent window that sits on top of your game. When the window is open, GSM will then begin capturing your screen on every text event from Agent, Textractor, LunaTranslator, GSM's OCR, etc. And then scan that captured image for text. If text is found, it gets placed on-screen overtop of the text, but still invisible unless hovered.
 
 ## Hotkeys
 
