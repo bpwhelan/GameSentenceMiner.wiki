@@ -57,3 +57,39 @@ These are just settings I like to use with GSM Overlay to give a true overlay ex
 * Scanning -> Scan modifier key - `No key` - Just hover over text to scan.
 * Scanning -> Select Matched Text - `Disabled` - Looks nice.
 * Pop up Behavior -> Auto-hide search popup - `Enabled` - Delay - `50` - Hides the popup after a short delay if you move your mouse away.
+
+## Custom (Glassy) CSS for Yomitan
+You can add this CSS to Yomitan's Custom CSS section to gives it the glassy look that fits better with the transparent overlay. This may be bundled into the overlay in the future.
+
+### `Popup CSS`
+```css
+body {
+  background: transparent !important; 
+  color: #dfdfdf; /* default text color */
+}
+
+.gloss-sc-thead,
+.gloss-sc-tfoot,
+.gloss-sc-th {
+  background-color: transparent;
+}
+
+.headword-term > ruby > rt {
+  color: #979797;
+}
+```
+
+### `Popup Outer CSS`
+
+```css
+/* This part goes in the "Popup outer CSS" */
+/*========== Glassy efect ==========*/
+
+iframe.yomitan-popup {
+  background: rgba(45, 45, 55, 0.85) !important;
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+```
