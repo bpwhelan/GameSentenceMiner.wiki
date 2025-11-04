@@ -28,17 +28,23 @@ This is just an alternative to the on-screen lookups, and exists so you can get 
 
 ### GSM Settings
 
-![alt text](image-2.png)
+These settings are located in GSM, not the Overlay.
 
-* **Websocket Port** - Port the overlay listens on for incoming plaintext websocket messages. Default: `55499`.
-* **Engine** - Which overlay engine to use (e.g. `OverlayEngine.LENS.value`). Default: `OverlayEngine.LENS.value`.
-* **Monitor to Capture** - Display index to capture (0 = primary). Default: `0`.
+![alt text](image-3.png)
+
+* **Websocket Port** - Port the overlay listens on for incoming plaintext websocket messages <span style="color:red">You should pretty much never change this.</span> Default: `55499`.
+* **Engine** - Which overlay engine to use (e.g. `lens`). Default: `lens`.
+* **Monitor to Capture** - Monitor to capture for overlay.
 * **Periodic Scan** - If enabled, the overlay will scan at regular intervals instead of only on text events. Default: `False`.
 * **Periodic Interval** - Seconds between periodic scans when `periodic` is enabled. Default: `1.0`.
 * **Scan Delay** - Seconds to wait after a text event before performing a scan (Useful if the game's text doesn't appear instantly). Default: `0.25`.
+* **Periodic Match Ratio** - The minimum match ratio for detected text when using periodic scanning (0.0-1.0). Higher Value means more scans/updates. Default: `0.9`.
+* **Local Scans Per Text Event** - Number of local OCR scans to perform per text event (0 = disabled). Default: `1`.
 * **Minimum Character Size** - Ignore detected text smaller than this pixel height (set to `0` to disable). Default: `0`.
 
 ### Overlay Settings
+
+These settings are located in the Overlay app itself. You can open the settings by pressing the `Alt + Shift + S` hotkey.
 
 ![alt text](image-1.png)
 
@@ -57,6 +63,7 @@ These are just settings I like to use with GSM Overlay to give a true overlay ex
 * Scanning -> Scan modifier key - `No key` - Just hover over text to scan.
 * Scanning -> Select Matched Text - `Disabled` - Looks nice.
 * Pop up Behavior -> Auto-hide search popup - `Enabled` - Delay - `50` - Hides the popup after a short delay if you move your mouse away.
+* Pop up Behavior -> Allow scanning popup content - `Disabled` - Currently there is an issue with this enabled.
 
 ## Custom (Glassy) CSS for Yomitan
 You can add this CSS to Yomitan's Custom CSS section to gives it the glassy look that fits better with the transparent overlay. This may be bundled into the overlay in the future.
@@ -93,3 +100,19 @@ iframe.yomitan-popup {
   border: 1px solid rgba(255, 255, 255, 0.2) !important;
 }
 ```
+
+
+## Known Issues/Troubleshooting
+
+### Only the first part of the text is detected
+
+This happens because the text appears slowly over time, and the overlay only captures the screen once per text event.
+
+The preferred fix for this is setting your game to display text **instantly** if possible.
+
+If your game does not support this, increase the `Scan Delay` setting in GSM Overlay Settings to a higher value (e.g. `0.5` or `1.0` seconds) so that it waits longer before capturing the screen. You can also use `Local Scans Per Text Event` to have it do multiple scans after a text event, to maintain snappiness.
+
+
+### The yomitan popup is uninteractable
+
+This is due to a bug with `Allow Scanning Popup Content` in Yomitan. The workaround is to disable that setting for now.
