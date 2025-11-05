@@ -24,6 +24,7 @@ To remediate this. I recommend setting up a profile in Yomitan to only work on t
 ## In Texthooker
 
 I recommend getting rid of \n characters so that everything flows through Yomitan.
+<img width="735" height="475" alt="image" src="https://github.com/user-attachments/assets/50537106-c98a-4205-a4c2-09be06ad36be" />
 
 ## Future?
 
