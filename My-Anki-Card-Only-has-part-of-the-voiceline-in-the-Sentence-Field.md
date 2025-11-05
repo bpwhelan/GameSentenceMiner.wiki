@@ -19,3 +19,12 @@ To remediate this. I recommend setting up a profile in Yomitan to only work on t
 ### Set Termination Method
 
 <img width="723" height="395" alt="msedge_tFmYtlK7XX" src="https://github.com/user-attachments/assets/b96a3a83-f09b-4513-ab9a-0fb2a258e78d" />
+
+
+## In Texthooker
+
+I recommend getting rid of \n characters so that everything flows through Yomitan.
+
+## Future?
+
+Maybe GSM replaces the sentence in the future, but the sentence coming from Yomitan is important for figuring out what line we mined, so I'm not convinced yet.
