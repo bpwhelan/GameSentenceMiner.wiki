@@ -1,3 +1,7 @@
+GSM NOW TRIMS THESE AUTOMATICALLY BY DEFAULT. SEE `Trim Black Bars` in `SCREENSHOT` TAB.
+
+---
+
 GSM simply grabs the image from OBS. Fixing these screenshots can be done by making a new Profile in OBS. 
 
 ### Setting up new Profile for 4:3
