@@ -116,3 +116,8 @@ If your game does not support this, increase the `Scan Delay` setting in GSM Ove
 ### The yomitan popup is uninteractable
 
 This is due to a bug with `Allow Scanning Popup Content` in Yomitan. The workaround is to disable that setting for now.
+
+## Acknowledgements
+
+* Original Project, pretty much entirely re-written though - https://github.com/Saplling/transparent-texthooker-overlay 
+* Kalleo in TMW for inspiration for the CSS. [His Site](https://umnv.notion.site/Game-Resources-4e0d6ce2ff2842b682bfbfd68c8e2ea5). [Original Post](https://discord.com/channels/617136488840429598/778430038159655012/1399881302861152357)
